@@ -29,3 +29,5 @@ To create a 3D mechanical component using the Sweep feature by moving a selected
 
 ## Result
 Successfully created a 3D mechanical component using the Sweep feature in 3DEXPERIENCE.
+
+**link** https://drive.google.com/file/d/1u2AxTWTElGx3w5gQirQvthLiTei7e8XT/view?usp=drive_link
