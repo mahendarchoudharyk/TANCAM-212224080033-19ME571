@@ -31,3 +31,5 @@ To create and modify complex surface geometry using the Fill and Trim features i
 
 ## Result
 Successfully created a surface using the Fill feature and modified its geometry using the Trim feature in 3DEXPERIENCE.
+
+**LINK** https://drive.google.com/file/d/1FgWgh_Q5CC_FfMQRINjppvvB-ilM0g5Y/view?usp=drive_link
