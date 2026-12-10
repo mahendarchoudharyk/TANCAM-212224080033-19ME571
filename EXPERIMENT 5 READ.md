@@ -31,3 +31,4 @@ To create a mechanical shaft assembly using the Assembly Design application in 3
 
 ## Result
 Successfully created a shaft assembly in 3DEXPERIENCE by integrating multiple mechanical components using appropriate assembly constraints.
+**link**https://drive.google.com/file/d/1yGgAuCcix66sg-RhiinfCajj3Cswmxzl/view?usp=drive_link
