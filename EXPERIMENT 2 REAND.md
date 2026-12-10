@@ -28,3 +28,5 @@ To create a 3D rotational mechanical component using the Shaft feature in the 3D
 
 ## Result
 Successfully created a rotational 3D mechanical component using the Shaft feature in 3DEXPERIENCE.
+
+**link** https://drive.google.com/file/d/1tW4VrJ_dKty7Hup2P97Ql5qHZ4bI1h-j/view?usp=drive_link
