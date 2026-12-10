@@ -26,3 +26,6 @@ To create a 3D mechanical component using Pad and Pocket features in the 3DEXPER
 
 ### Result
 Successfully created a 3D mechanical component using Pad and Pocket features in 3DEXPERIENCE.
+
+**link**
+https://drive.google.com/file/d/1hL6ESH_6CQ-nXEyeDxVkBIBZsYNLe1JM/view?usp=drive_link
