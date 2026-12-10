@@ -33,3 +33,5 @@ To perform structural analysis of a cantilever beam using the Simulation applica
 
 ## Result
 Successfully performed structural simulation of a cantilever beam in 3DEXPERIENCE and evaluated its stress distribution and deformation under the applied loading conditions.
+
+**LINK**https://drive.google.com/file/d/1rqc5BZeZyYny3LvFPoFPrBZ01GxPMf4w/view?usp=drive_link
